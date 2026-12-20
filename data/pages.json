@@ -1,0 +1,262 @@
+[
+{
+"path": "",
+"title": "Home"
+},
+{
+"path": "services",
+"title": "Interior Design Services"
+},
+{
+"path": "services/home-interior",
+"title": "Home Interior"
+},
+{
+"path": "services/home-interior/interior-style",
+"title": "Interior Style in Chennai"
+},
+{
+"path": "services/home-interior/wardrobes-and-loft",
+"title": "Wardrobes and Loft in Chennai"
+},
+{
+"path": "services/home-interior/crockery-unit",
+"title": "Crockery Unit in Chennai"
+},
+{
+"path": "services/home-interior/living-room-interior",
+"title": "Living Room Interior in Chennai"
+},
+{
+"path": "services/home-interior/electrical-and-plumbing-work",
+"title": "Electrical and Plumbing Work in Chennai"
+},
+{
+"path": "services/home-interior/bathroom-interior",
+"title": "Bathroom Interior in Chennai"
+},
+{
+"path": "services/home-interior/wallpaper-design",
+"title": "Wallpaper Design in Chennai"
+},
+{
+"path": "services/home-interior/modular-kitchen-design",
+"title": "Modular Kitchen Design in Chennai"
+},
+{
+"path": "services/home-interior/tv-unit",
+"title": "TV Unit in Chennai"
+},
+{
+"path": "services/home-interior/outdoor-utility-area-space-planning",
+"title": "Outdoor Utility Area Space Planning in Chennai"
+},
+{
+"path": "services/home-interior/dining-room-interior",
+"title": "Dining Room Interior in Chennai"
+},
+{
+"path": "services/home-interior/bedroom-interior",
+"title": "Bedroom Interior in Chennai"
+},
+{
+"path": "services/home-interior/indoor-space-planning",
+"title": "Indoor Space Planning in Chennai"
+},
+{
+"path": "services/home-interior/home-painting-services",
+"title": "Home Painting Services in Chennai"
+},
+{
+"path": "services/office-interior",
+"title": "Office Interior"
+},
+{
+"path": "services/office-interior/glazing-cladding",
+"title": "Glazing and Cladding for offices in Chennai"
+},
+{
+"path": "services/office-interior/false-ceiling",
+"title": "False Ceiling for offices in Chennai"
+},
+{
+"path": "services/office-interior/flooring-designs",
+"title": "Flooring Designs for offices in Chennai"
+},
+{
+"path": "services/office-interior/cctv",
+"title": "CCTV for offices in Chennai"
+},
+{
+"path": "services/office-interior/access-control-system",
+"title": "Access Control System for offices in Chennai"
+},
+{
+"path": "services/office-interior/hvac-works",
+"title": "HVAC Works for offices in Chennai"
+},
+{
+"path": "services/office-interior/door-system",
+"title": "Door System for offices in Chennai"
+},
+{
+"path": "services/office-interior/cabin-and-partitions",
+"title": "Cabins and Partitions for offices in Chennai"
+},
+{
+"path": "services/office-interior/wall-designs",
+"title": "Wall Designs for offices in Chennai"
+},
+{
+"path": "services/office-interior/fire-and-safety",
+"title": "Fire and Safety for offices in Chennai"
+},
+{
+"path": "services/office-interior/lights-works",
+"title": "Lighting Works for offices in Chennai"
+},
+{
+"path": "services/office-interior/network-control",
+"title": "Network Control for offices in Chennai"
+},
+{
+"path": "services/office-interior/video-conferencing-works",
+"title": "Video Conferencing Works for offices in Chennai"
+},
+{
+"path": "services/commercial-interior",
+"title": "Commercial Interior"
+},
+{
+"path": "services/commercial-interior/glazing-cladding",
+"title": "Glazing and Cladding for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/false-ceiling",
+"title": "False Ceiling for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/flooring-designs",
+"title": "Flooring Designs for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/cctv",
+"title": "CCTV for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/access-control-system",
+"title": "Access Control System for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/hvac-works",
+"title": "HVAC Works for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/door-system",
+"title": "Door System for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/cabin-and-partitions",
+"title": "Cabins and Partitions for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/wall-designs",
+"title": "Wall Designs for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/fire-and-safety",
+"title": "Fire and Safety for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/lights-works",
+"title": "Lighting Works for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/network-control",
+"title": "Network Control for commercial spaces in Chennai"
+},
+{
+"path": "services/commercial-interior/video-conferencing-works",
+"title": "Video Conferencing Works for commercial spaces in Chennai"
+},
+{
+"path": "projects",
+"title": "Projects and Portfolio"
+},
+{
+"path": "projects/modular-kitchen",
+"title": "Modular Kitchen Projects"
+},
+{
+"path": "projects/pooja-shelves",
+"title": "Pooja Shelves Projects"
+},
+{
+"path": "projects/wardrobes",
+"title": "Wardrobe Projects"
+},
+{
+"path": "projects/living-rooms",
+"title": "Living Room Projects"
+},
+{
+"path": "projects/bedrooms",
+"title": "Bedroom Projects"
+},
+{
+"path": "projects/workspaces",
+"title": "Office and Commercial Projects"
+},
+{
+"path": "gallery",
+"title": "Interior Design Gallery"
+},
+{
+"path": "about",
+"title": "About Us"
+},
+{
+"path": "process",
+"title": "Our Design Process"
+},
+{
+"path": "testimonials",
+"title": "Client Testimonials"
+},
+{
+"path": "faq",
+"title": "Interior Design FAQ"
+},
+{
+"path": "pricing",
+"title": "Interior Design Packages and Pricing"
+},
+{
+"path": "contact",
+"title": "Contact Us"
+},
+{
+"path": "privacy-policy",
+"title": "Privacy Policy"
+},
+{
+"path": "terms-and-conditions",
+"title": "Terms and Conditions"
+},
+{
+"path": "cookie-policy",
+"title": "Cookie Policy"
+},
+{
+"path": "disclaimer",
+"title": "Disclaimer"
+},
+{
+"path": "refund-and-return-policy",
+"title": "Refund and Return Policy"
+},
+{
+"path": "sitemap",
+"title": "Sitemap"
+}
+]

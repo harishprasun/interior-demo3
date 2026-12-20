@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Owner tools · customer sheet</title>
+<link rel="stylesheet" href="admin.css?v=20261220">
+<script src="../assets/js/site-config.js?v=20261220"></script>
+<script src="lib.js?v=20261220" defer></script>
+<script src="owner.js?v=20261220" defer></script>
+</head>
+<body class="owner">
+<main class="owner-main">
+ <div class="logo-mark" aria-hidden="true"></div>
+ <h1>Owner tools: customer sheet</h1>
+ <p class="hint">Drop your private <b>tenants.xlsx</b> here. It is read only inside this browser and never uploaded. You get a ZIP with one profile per customer (<code>data/t/&lt;demo-key&gt;.json</code>) and a list of demo links. Upload the ZIP's <code>data</code> folder to your GitHub repository.</p>
+ <div class="f"><label for="base">Your website address</label><input id="base" placeholder="https://yourname.github.io/your-repo/"></div>
+ <div class="drop" id="drop" tabindex="0" role="button" aria-label="Choose tenants.xlsx">Drop tenants.xlsx here or click to choose<input type="file" id="file" accept=".xlsx" hidden></div>
+ <div id="out"></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; connect-src 'self' https://api.github.com https://*.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Website dashboard</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="admin.css?v=20261220">
+<script src="../assets/js/site-config.js?v=20261220"></script>
+<script src="lib.js?v=20261220" defer></script>
+<script src="admin.js?v=20261220" defer></script>
+</head>
+<body>
+<!-- ============ LOGIN ============ -->
+<section id="login" class="login">
+ <form class="login-card" id="login-form" autocomplete="on">
+  <div class="logo-mark" aria-hidden="true"></div>
+  <h1>Website dashboard</h1>
+  <p class="sub">Sign in to edit and publish your website.</p>
+  <label for="l-key">Website ID (demo key)</label>
+  <input id="l-key" name="username" autocomplete="username" required pattern="[a-z0-9][a-z0-9\-]{3,47}" spellcheck="false" autocapitalize="off">
+  <label for="l-pw">Password</label>
+  <input id="l-pw" name="password" type="password" autocomplete="current-password" required minlength="6">
+  <button class="b primary" type="submit">Sign in</button>
+  <p class="msg" id="login-msg" role="alert"></p>
+ </form>
+</section>
+
+<!-- ============ APP ============ -->
+<div id="app" class="app" hidden>
+ <header class="top">
+  <div class="brand"><span class="logo-mark sm" aria-hidden="true"></span><b id="t-name">Website</b></div>
+  <label class="sr" for="page-sel">Page</label>
+  <select id="page-sel" title="Page to edit"></select>
+  <div class="seg" role="group" aria-label="Preview device">
+   <button data-dev="m" aria-pressed="true" title="Phone">Phone</button><button data-dev="t" aria-pressed="false" title="Tablet">Tablet</button><button data-dev="d" aria-pressed="false" title="Laptop">Laptop</button>
+  </div>
+  <span class="grow"></span>
+  <span class="status" id="status" role="status">All changes saved as draft</span>
+  <button class="b" id="btn-preview" title="Open draft preview in a new tab">Preview</button>
+  <button class="b primary" id="btn-publish">Publish</button>
+  <button class="b ghost" id="btn-logout" title="Sign out">Sign out</button>
+ </header>
+
+ <nav class="tabs" role="tablist" aria-label="Dashboard panels">
+  <button role="tab" data-tab="sections" aria-selected="true">Sections</button>
+  <button role="tab" data-tab="business" aria-selected="false">Business</button>
+  <button role="tab" data-tab="theme" aria-selected="false">Theme</button>
+  <button role="tab" data-tab="media" aria-selected="false">Media</button>
+  <button role="tab" data-tab="pages" aria-selected="false">Pages</button>
+  <button role="tab" data-tab="help" aria-selected="false">Help</button>
+ </nav>
+
+ <aside class="left" id="left">
+  <div class="panel" data-panel="sections">
+   <h2>Sections on this page</h2>
+   <p class="hint">Click a section to jump to it. Use the eye to show or hide it for visitors. Each section keeps its last 3 changes for undo and redo.</p>
+   <ul class="sec-list" id="sec-list"></ul>
+  </div>
+  <div class="panel" data-panel="business" hidden>
+   <h2>Business details</h2>
+   <div class="row-undo"><button class="b sm" data-undo="business">Undo</button><button class="b sm" data-redo="business">Redo</button></div>
+   <div id="biz-form" class="form"></div>
+  </div>
+  <div class="panel" data-panel="theme" hidden>
+   <h2>Colours and fonts</h2>
+   <div class="row-undo"><button class="b sm" data-undo="theme">Undo</button><button class="b sm" data-redo="theme">Redo</button></div>
+   <h3>Presets</h3><div id="presets" class="presets"></div>
+   <h3>Colours</h3><div id="colors" class="form"></div>
+   <p class="hint" id="contrast"></p>
+   <h3>Fonts</h3><div id="fonts" class="form"></div>
+  </div>
+  <div class="panel" data-panel="media" hidden>
+   <h2>Media library</h2>
+   <div id="quota" class="quota"></div>
+   <p class="hint">To replace an image or video, click it in the preview. Every photo has a phone, tablet and laptop version so it fits each screen.</p>
+   <ul id="media-list" class="media-list"></ul>
+  </div>
+  <div class="panel" data-panel="pages" hidden>
+   <h2>Pages</h2>
+   <p class="hint" id="pages-note"></p>
+   <input id="page-filter" type="search" placeholder="Filter pages" aria-label="Filter pages">
+   <ul id="page-list" class="page-list"></ul>
+  </div>
+  <div class="panel" data-panel="help" hidden>
+   <h2>How to edit</h2>
+   <ol class="help">
+    <li><b>Text:</b> click any heading or paragraph in the preview and type. Press Enter to finish.</li>
+    <li><b>Emphasis:</b> wrap words in *stars* to show them in the accent italic style.</li>
+    <li><b>Auto details:</b> type {name}, {city}, {phone} or {email} and they fill in from Business details.</li>
+    <li><b>Images and videos:</b> click them in the preview, then upload the phone, tablet and laptop versions. Wrong sizes are detected and can be auto-cropped.</li>
+    <li><b>Sections:</b> hide or show whole sections in the Sections tab.</li>
+    <li><b>Undo:</b> each section remembers its last 3 changes. Ctrl+Z / Ctrl+Y also work.</li>
+    <li><b>Publish:</b> your changes stay as a private draft on this device until you press Publish.</li>
+   </ol>
+  </div>
+ </aside>
+
+ <main class="stage" id="stage">
+  <div class="frame-wrap" id="frame-wrap"><iframe id="frame" title="Website preview" src="about:blank"></iframe></div>
+ </main>
+
+ <aside class="right" id="inspector" aria-label="Inspector">
+  <div class="insp-empty" id="insp-empty"><h2>Inspector</h2><p class="hint">Click any text, image, video or section in the preview to edit it here.</p></div>
+  <div id="insp" hidden></div>
+ </aside>
+</div>
+
+<dialog id="dlg" class="dlg"><form method="dialog" id="dlg-body"></form></dialog>
+</body>
+</html>

@@ -1,0 +1,82 @@
+{
+ "key": "kolam-demo-7q2x",
+ "id": "kolam",
+ "active": true,
+ "business": {
+  "name": "Kolam Interiors",
+  "tagline": "Interiors drawn with intent",
+  "designer": "Lead Designer (sample)",
+  "phone": "+91 90000 00000",
+  "whatsapp": "919000000000",
+  "email": "hello@example.com",
+  "address": "Studio address (sample), Anna Nagar, Chennai 600040",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "areas": [
+   "Anna Nagar",
+   "Adyar",
+   "Velachery",
+   "OMR",
+   "ECR",
+   "Porur",
+   "Tambaram",
+   "T. Nagar"
+  ],
+  "map_query": "Anna Nagar, Chennai",
+  "facebook": "https://www.facebook.com/",
+  "instagram": "https://www.instagram.com/",
+  "youtube": "https://www.youtube.com/",
+  "pinterest": "https://www.pinterest.com/",
+  "hours": "Mon – Sat, 10:00 am – 7:00 pm",
+  "price_1": "3.5 L",
+  "price_2": "5.9 L",
+  "price_3": "9.5 L"
+ },
+ "theme": {
+  "bg": "#0e0d0b",
+  "bg2": "#15130f",
+  "surface": "#1c1914",
+  "ink": "#f2ece1",
+  "ink2": "#b9b0a1",
+  "accent": "#c6a46c",
+  "accentInk": "#14110c",
+  "line": "#2d2922",
+  "fontHead": "Cormorant Garamond",
+  "fontBody": "Manrope"
+ },
+ "_sheet_theme": {
+  "bg": "#0e0d0b",
+  "bg2": "#15130f",
+  "surface": "#1c1914",
+  "ink": "#f2ece1",
+  "ink2": "#b9b0a1",
+  "accent": "#c6a46c",
+  "accentInk": "#14110c",
+  "line": "#2d2922",
+  "fontHead": "Cormorant Garamond",
+  "fontBody": "Manrope"
+ },
+ "pages": {
+  "visible": []
+ },
+ "limits": {
+  "images": 200,
+  "videos": 30,
+  "storageMB": 1024
+ },
+ "auth": {
+  "salt": "k5rtPpV+1FshkNrcXQl8LQ==",
+  "hash": "jxvF6NSscEkNLFPusnbNQlVQ5Te7zvcfDo7SFIH+4mc=",
+  "iter": 100000
+ },
+ "content": {},
+ "media": {},
+ "sections": {},
+ "usage": {
+  "images": 0,
+  "videos": 0,
+  "bytes": 0
+ },
+ "updated": "2026-12-20T08:20:32Z",
+ "rev": 1
+}

@@ -1,0 +1,86 @@
+{
+ "key": "aaravam-demo-k8m3",
+ "id": "aaravam",
+ "active": true,
+ "business": {
+  "name": "Aaravam Design Studio",
+  "tagline": "Calm homes, crafted locally",
+  "designer": "Designer name (sample)",
+  "phone": "+91 90000 00001",
+  "whatsapp": "919000000001",
+  "email": "studio@example.com",
+  "address": "Studio address (sample), RS Puram, Coimbatore 641002",
+  "city": "Coimbatore",
+  "state": "Tamil Nadu",
+  "areas": [
+   "RS Puram",
+   "Saravanampatti",
+   "Peelamedu",
+   "Vadavalli",
+   "Singanallur"
+  ],
+  "map_query": "RS Puram, Coimbatore",
+  "instagram": "https://www.instagram.com/",
+  "hours": "Mon – Sat, 9:30 am – 6:30 pm",
+  "price_1": "3.2 L",
+  "price_2": "5.4 L",
+  "price_3": "8.9 L"
+ },
+ "theme": {
+  "bg": "#f6f1e9",
+  "bg2": "#efe7db",
+  "surface": "#fbf8f3",
+  "ink": "#231d17",
+  "ink2": "#5f554a",
+  "accent": "#a4572f",
+  "accentInk": "#ffffff",
+  "line": "#ddd2c3",
+  "fontHead": "Playfair Display",
+  "fontBody": "Jost"
+ },
+ "_sheet_theme": {
+  "bg": "#f6f1e9",
+  "bg2": "#efe7db",
+  "surface": "#fbf8f3",
+  "ink": "#231d17",
+  "ink2": "#5f554a",
+  "accent": "#a4572f",
+  "accentInk": "#ffffff",
+  "line": "#ddd2c3",
+  "fontHead": "Playfair Display",
+  "fontBody": "Jost"
+ },
+ "pages": {
+  "visible": [
+   "home",
+   "about",
+   "services/home-interior/*",
+   "projects",
+   "gallery",
+   "contact",
+   "privacy-policy",
+   "terms-and-conditions",
+   "sitemap"
+  ]
+ },
+ "limits": {
+  "images": 200,
+  "videos": 30,
+  "storageMB": 1024
+ },
+ "auth": {
+  "salt": "rwu++c7G7+r17GBXpFVv3A==",
+  "hash": "8YHdneDrUcmDPyqWnEgIpMAgoymC0Ya/OtI9lTgSLOU=",
+  "iter": 100000
+ },
+ "content": {},
+ "media": {},
+ "sections": {},
+ "usage": {
+  "images": 0,
+  "videos": 0,
+  "bytes": 0
+ },
+ "updated": "2026-12-20T08:20:32Z",
+ "rev": 1
+}

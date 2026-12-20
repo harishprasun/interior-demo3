@@ -1,0 +1,1166 @@
+{
+ "groups": [
+  {
+   "slug": "home-interior",
+   "name": "Home Interior",
+   "url": "services/home-interior/",
+   "summary": "Complete interiors for apartments, villas and independent houses.",
+   "services": [
+    {
+     "slug": "interior-style",
+     "name": "Interior Style",
+     "url": "services/home-interior/interior-style/",
+     "summary": "A defined design language for your whole home, from palette to hardware.",
+     "includes": [
+      "Style discovery session and mood boards",
+      "Material, colour and texture palette",
+      "Furniture and d\u00e9cor direction for each room",
+      "3D views of key spaces before execution",
+      "Styling of art, lighting and soft furnishings"
+     ],
+     "options": [
+      "Warm Minimal",
+      "Indo-Modern",
+      "Contemporary Luxe"
+     ],
+     "images": [
+      "living-07",
+      "living-22",
+      "living-18",
+      "living-09",
+      "living-15",
+      "living-24"
+     ]
+    },
+    {
+     "slug": "wardrobes-and-loft",
+     "name": "Wardrobes and Loft",
+     "url": "services/home-interior/wardrobes-and-loft/",
+     "summary": "Floor-to-ceiling wardrobes with lofts planned around what you store.",
+     "includes": [
+      "Storage audit and internal layout",
+      "Sliding, hinged or walk-in configurations",
+      "Lofts with lift-up or shutter access",
+      "Soft-close hardware and internal lighting",
+      "Moisture-resistant carcass options"
+     ],
+     "options": [
+      "Sliding",
+      "Hinged",
+      "Walk-in"
+     ],
+     "images": [
+      "wardrobe-01",
+      "wardrobe-02",
+      "bedroom-17",
+      "bedroom-07",
+      "kitchen-10",
+      "bedroom-04"
+     ]
+    },
+    {
+     "slug": "crockery-unit",
+     "name": "Crockery Unit",
+     "url": "services/home-interior/crockery-unit/",
+     "summary": "Display and storage units for crockery, glassware and serveware.",
+     "includes": [
+      "Glass-front display with profile lighting",
+      "Drawers for cutlery and linen",
+      "Counter space for serving",
+      "Bar or tea station options",
+      "Matching finish to the dining area"
+     ],
+     "options": [
+      "Wall-hung",
+      "Floor-standing",
+      "Built-in niche"
+     ],
+     "images": [
+      "kitchen-07",
+      "wardrobe-02",
+      "tv-02",
+      "kitchen-04",
+      "dining-04",
+      "dining-03"
+     ]
+    },
+    {
+     "slug": "living-room-interior",
+     "name": "Living Room Interior",
+     "url": "services/home-interior/living-room-interior/",
+     "summary": "Living rooms planned for conversation, family time and guests.",
+     "includes": [
+      "Furniture layout and seating plan",
+      "Feature wall and TV wall design",
+      "Ceiling and lighting plan",
+      "Curtains, rugs and soft furnishings",
+      "D\u00e9cor and art styling"
+     ],
+     "options": [
+      "Compact apartment",
+      "Villa lounge",
+      "Family hall"
+     ],
+     "images": [
+      "living-12",
+      "living-03",
+      "living-11",
+      "living-14",
+      "living-19",
+      "living-26"
+     ]
+    },
+    {
+     "slug": "electrical-and-plumbing-work",
+     "name": "Electrical and Plumbing Work",
+     "url": "services/home-interior/electrical-and-plumbing-work/",
+     "summary": "Concealed wiring, lighting points and plumbing planned with the interiors.",
+     "includes": [
+      "Electrical point layout drawings",
+      "Concealed wiring and distribution boards",
+      "Lighting circuits and smart switch provisions",
+      "Concealed plumbing and fixture installation",
+      "Testing before handover"
+     ],
+     "options": [
+      "New home",
+      "Renovation",
+      "Upgrade"
+     ],
+     "images": [
+      "elec-01",
+      "plumb-01",
+      "bath-04",
+      "kitchen-03",
+      "lights-02",
+      "bath-08"
+     ]
+    },
+    {
+     "slug": "bathroom-interior",
+     "name": "Bathroom Interior",
+     "url": "services/home-interior/bathroom-interior/",
+     "summary": "Bathrooms with good waterproofing, storage and finishes that last.",
+     "includes": [
+      "Waterproofing and slope planning",
+      "Vanity and mirror cabinet design",
+      "Shower partitions and niches",
+      "Tile and fixture selection",
+      "Ventilation and lighting"
+     ],
+     "options": [
+      "Wet and dry zones",
+      "Spa style",
+      "Compact"
+     ],
+     "images": [
+      "bath-07",
+      "bath-03",
+      "bath-01",
+      "bath-06",
+      "bath-09",
+      "bath-04"
+     ]
+    },
+    {
+     "slug": "wallpaper-design",
+     "name": "Wallpaper Design",
+     "url": "services/home-interior/wallpaper-design/",
+     "summary": "Wallpaper and wall coverings selected and installed for your rooms.",
+     "includes": [
+      "Pattern and colour selection",
+      "Wall surface preparation",
+      "Custom-printed murals",
+      "Installation with matched joints",
+      "Care guidance"
+     ],
+     "options": [
+      "Textured",
+      "Pattern",
+      "Mural"
+     ],
+     "images": [
+      "living-14",
+      "bedroom-12",
+      "living-24",
+      "wall-03",
+      "wall-02",
+      "bedroom-13"
+     ]
+    },
+    {
+     "slug": "modular-kitchen-design",
+     "name": "Modular Kitchen Design",
+     "url": "services/home-interior/modular-kitchen-design/",
+     "summary": "Modular kitchens planned around Indian cooking and storage.",
+     "includes": [
+      "L, U, parallel, straight and island layouts",
+      "Tall units, corner solutions and pull-outs",
+      "Hob, chimney and appliance planning",
+      "Countertop and backsplash selection",
+      "Utility area connection"
+     ],
+     "options": [
+      "L-shaped",
+      "Parallel",
+      "Island"
+     ],
+     "images": [
+      "kitchen-05",
+      "kitchen-01",
+      "kitchen-09",
+      "kitchen-08",
+      "kitchen-06",
+      "kitchen-02"
+     ]
+    },
+    {
+     "slug": "tv-unit",
+     "name": "TV Unit",
+     "url": "services/home-interior/tv-unit/",
+     "summary": "TV walls that hide cables and add storage.",
+     "includes": [
+      "Concealed wiring and cable management",
+      "Wall panelling in veneer, fluted or stone finish",
+      "Floating consoles and drawers",
+      "Display niches with lighting",
+      "Speaker and set-top box provisions"
+     ],
+     "options": [
+      "Floating console",
+      "Full-wall panel",
+      "Library wall"
+     ],
+     "images": [
+      "tv-01",
+      "tv-02",
+      "living-06",
+      "living-03",
+      "living-26",
+      "living-12"
+     ]
+    },
+    {
+     "slug": "outdoor-utility-area-space-planning",
+     "name": "Outdoor Utility Area Space Planning",
+     "url": "services/home-interior/outdoor-utility-area-space-planning/",
+     "summary": "Balconies, utilities and outdoor areas planned for real use.",
+     "includes": [
+      "Washing and drying layout",
+      "Weather-resistant storage",
+      "Balcony seating and planters",
+      "Outdoor flooring and lighting",
+      "Drainage and water points"
+     ],
+     "options": [
+      "Utility",
+      "Balcony lounge",
+      "Terrace"
+     ],
+     "images": [
+      "outdoor-01",
+      "ext-09",
+      "living-13",
+      "ext-07",
+      "outdoor-02",
+      "ext-10"
+     ]
+    },
+    {
+     "slug": "dining-room-interior",
+     "name": "Dining Room Interior",
+     "url": "services/home-interior/dining-room-interior/",
+     "summary": "Dining spaces planned with lighting, storage and flow to the kitchen.",
+     "includes": [
+      "Table size and seating plan",
+      "Pendant and ambient lighting",
+      "Crockery and bar units",
+      "Feature wall or partition",
+      "Flow to kitchen and living"
+     ],
+     "options": [
+      "Four-seater",
+      "Six to eight",
+      "Open plan"
+     ],
+     "images": [
+      "dining-04",
+      "dining-03",
+      "dining-01",
+      "dining-02",
+      "kitchen-07",
+      "living-11"
+     ]
+    },
+    {
+     "slug": "bedroom-interior",
+     "name": "Bedroom Interior",
+     "url": "services/home-interior/bedroom-interior/",
+     "summary": "Bedrooms designed for rest, storage and calm.",
+     "includes": [
+      "Bed and headboard wall design",
+      "Wardrobe and dresser planning",
+      "Study or reading corner",
+      "Lighting scenes for night use",
+      "Curtains and blackout solutions"
+     ],
+     "options": [
+      "Master suite",
+      "Kids room",
+      "Guest room"
+     ],
+     "images": [
+      "bedroom-12",
+      "bedroom-09",
+      "bedroom-16",
+      "bedroom-14",
+      "bedroom-05",
+      "bedroom-10"
+     ]
+    },
+    {
+     "slug": "indoor-space-planning",
+     "name": "Indoor Space Planning",
+     "url": "services/home-interior/indoor-space-planning/",
+     "summary": "Layouts that make every square foot of your home useful.",
+     "includes": [
+      "Measured drawings of your space",
+      "Furniture layout options",
+      "Circulation and storage planning",
+      "Natural light and ventilation review",
+      "Vastu-aware planning on request"
+     ],
+     "options": [
+      "Apartment",
+      "Independent house",
+      "Renovation"
+     ],
+     "images": [
+      "living-10",
+      "living-12",
+      "stairs-01",
+      "living-08",
+      "office-04",
+      "living-20"
+     ]
+    },
+    {
+     "slug": "home-painting-services",
+     "name": "Home Painting Services",
+     "url": "services/home-interior/home-painting-services/",
+     "summary": "Interior and exterior painting with proper surface preparation.",
+     "includes": [
+      "Surface inspection and damp treatment",
+      "Putty, primer and finish coats",
+      "Texture and accent walls",
+      "Exterior weatherproof coatings",
+      "Furniture covering and clean-up"
+     ],
+     "options": [
+      "Fresh coat",
+      "Accent walls",
+      "Exterior"
+     ],
+     "images": [
+      "paint-01",
+      "wall-03",
+      "living-24",
+      "living-14",
+      "bedroom-13",
+      "living-02"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "office-interior",
+   "name": "Office Interior",
+   "url": "services/office-interior/",
+   "summary": "Workspaces that support focus, collaboration and your brand.",
+   "services": [
+    {
+     "slug": "glazing-cladding",
+     "name": "Glazing and Cladding",
+     "url": "services/office-interior/glazing-cladding/",
+     "summary": "Glass facades, partitions and cladding for modern buildings.",
+     "includes": [
+      "Structural and semi-unitised glazing",
+      "ACP, HPL and stone cladding",
+      "Toughened and laminated glass",
+      "Facade lighting provisions",
+      "Sealing and weatherproofing"
+     ],
+     "options": [
+      "Curtain wall",
+      "Ventilated cladding",
+      "Accent cladding"
+     ],
+     "images": [
+      "ext-05",
+      "ext-08",
+      "office-17",
+      "ext-01",
+      "office-03",
+      "ext-03"
+     ]
+    },
+    {
+     "slug": "false-ceiling",
+     "name": "False Ceiling",
+     "url": "services/office-interior/false-ceiling/",
+     "summary": "Gypsum, grid and wooden ceilings with integrated lighting.",
+     "includes": [
+      "Gypsum and POP ceilings",
+      "Grid and acoustic ceiling tiles",
+      "Wooden and baffle ceilings",
+      "Cove and profile lighting",
+      "Service access panels"
+     ],
+     "options": [
+      "Gypsum",
+      "Acoustic grid",
+      "Baffle"
+     ],
+     "images": [
+      "living-03",
+      "office-09",
+      "living-05",
+      "bedroom-06",
+      "living-08",
+      "office-13"
+     ]
+    },
+    {
+     "slug": "flooring-designs",
+     "name": "Flooring Designs",
+     "url": "services/office-interior/flooring-designs/",
+     "summary": "Vitrified, wooden, vinyl, carpet and stone flooring.",
+     "includes": [
+      "Vitrified and large-format tiles",
+      "Engineered wood and laminate",
+      "Vinyl and carpet tiles",
+      "Natural stone",
+      "Levelling and skirting"
+     ],
+     "options": [
+      "High traffic",
+      "Warm finish",
+      "Acoustic"
+     ],
+     "images": [
+      "floor-01",
+      "living-26",
+      "office-07",
+      "living-11",
+      "office-08",
+      "bath-06"
+     ]
+    },
+    {
+     "slug": "cctv",
+     "name": "CCTV",
+     "url": "services/office-interior/cctv/",
+     "summary": "CCTV surveillance planned with your interiors.",
+     "includes": [
+      "Site survey and camera layout",
+      "IP and HD camera options",
+      "NVR and storage sizing",
+      "Concealed cabling",
+      "Remote viewing setup"
+     ],
+     "options": [
+      "Small premises",
+      "Multi-floor",
+      "Integrated"
+     ],
+     "images": [
+      "cctv-01",
+      "office-07",
+      "office-02",
+      "network-02",
+      "office-09",
+      "office-01"
+     ]
+    },
+    {
+     "slug": "access-control-system",
+     "name": "Access Control System",
+     "url": "services/office-interior/access-control-system/",
+     "summary": "Card, PIN, biometric and mobile access for your premises.",
+     "includes": [
+      "Card, PIN and biometric readers",
+      "Electromagnetic and electric strike locks",
+      "Attendance integration",
+      "Visitor management options",
+      "Emergency release"
+     ],
+     "options": [
+      "Single door",
+      "Networked",
+      "Integrated"
+     ],
+     "images": [
+      "access-01",
+      "office-18",
+      "office-02",
+      "office-01",
+      "office-17",
+      "network-01"
+     ]
+    },
+    {
+     "slug": "hvac-works",
+     "name": "HVAC Works",
+     "url": "services/office-interior/hvac-works/",
+     "summary": "Air-conditioning and ventilation coordinated with ceilings.",
+     "includes": [
+      "Heat load assessment",
+      "Cassette, ducted and VRF systems",
+      "Ducting and diffuser layouts",
+      "Fresh air and exhaust",
+      "Drain and service access"
+     ],
+     "options": [
+      "Split and cassette",
+      "Ducted",
+      "VRF"
+     ],
+     "images": [
+      "office-13",
+      "office-09",
+      "office-07",
+      "office-08",
+      "office-10",
+      "office-14"
+     ]
+    },
+    {
+     "slug": "door-system",
+     "name": "Door System",
+     "url": "services/office-interior/door-system/",
+     "summary": "Wooden, glass, fire-rated and automatic doors.",
+     "includes": [
+      "Flush and veneer doors",
+      "Frameless glass doors",
+      "Fire-rated doors",
+      "Automatic sliding doors",
+      "Door closers, locks and handles"
+     ],
+     "options": [
+      "Glass",
+      "Timber",
+      "Automatic"
+     ],
+     "images": [
+      "wardrobe-01",
+      "office-18",
+      "office-02",
+      "access-01",
+      "stairs-02",
+      "office-17"
+     ]
+    },
+    {
+     "slug": "cabin-and-partitions",
+     "name": "Cabins and Partitions",
+     "url": "services/office-interior/cabin-and-partitions/",
+     "summary": "Glass and drywall partitions for cabins and meeting rooms.",
+     "includes": [
+      "Glass partitions with frosting",
+      "Gypsum and drywall partitions",
+      "Acoustic insulation",
+      "Integrated doors and blinds",
+      "Cabling paths"
+     ],
+     "options": [
+      "All-glass",
+      "Solid",
+      "Hybrid"
+     ],
+     "images": [
+      "office-18",
+      "office-02",
+      "office-17",
+      "office-05",
+      "office-12",
+      "office-03"
+     ]
+    },
+    {
+     "slug": "wall-designs",
+     "name": "Wall Designs",
+     "url": "services/office-interior/wall-designs/",
+     "summary": "Feature walls in panelling, stone, slats and graphics.",
+     "includes": [
+      "Wooden and fluted panelling",
+      "Stone and textured finishes",
+      "Branding and graphic walls",
+      "Acoustic wall panels",
+      "Integrated lighting"
+     ],
+     "options": [
+      "Panelled",
+      "Stone",
+      "Graphic"
+     ],
+     "images": [
+      "tv-01",
+      "bath-09",
+      "living-21",
+      "living-11",
+      "office-04",
+      "bath-03"
+     ]
+    },
+    {
+     "slug": "fire-and-safety",
+     "name": "Fire and Safety",
+     "url": "services/office-interior/fire-and-safety/",
+     "summary": "Fire detection, alarms and suppression coordinated with interiors.",
+     "includes": [
+      "Smoke and heat detectors",
+      "Fire alarm panels",
+      "Sprinkler coordination",
+      "Extinguishers and hose reels",
+      "Exit signage and emergency lighting"
+     ],
+     "options": [
+      "Detection",
+      "Suppression",
+      "Life safety"
+     ],
+     "images": [
+      "office-09",
+      "office-07",
+      "office-13",
+      "office-10",
+      "office-01",
+      "office-14"
+     ]
+    },
+    {
+     "slug": "lights-works",
+     "name": "Lighting Works",
+     "url": "services/office-interior/lights-works/",
+     "summary": "Lighting design and installation for every space.",
+     "includes": [
+      "Lighting layout and lux planning",
+      "Cove, linear and track lights",
+      "Decorative pendants",
+      "Dimming and scene control",
+      "Energy-efficient LED fittings"
+     ],
+     "options": [
+      "Ambient",
+      "Task",
+      "Accent"
+     ],
+     "images": [
+      "lights-01",
+      "lights-02",
+      "dining-03",
+      "living-19",
+      "bedroom-16",
+      "dining-01"
+     ]
+    },
+    {
+     "slug": "network-control",
+     "name": "Network Control",
+     "url": "services/office-interior/network-control/",
+     "summary": "Structured cabling, racks and Wi-Fi for reliable networks.",
+     "includes": [
+      "Structured cabling",
+      "Rack and patch panel installation",
+      "Wi-Fi access point planning",
+      "Cable labelling and testing",
+      "Server room coordination"
+     ],
+     "options": [
+      "Small office",
+      "Multi-floor",
+      "Server room"
+     ],
+     "images": [
+      "network-01",
+      "network-02",
+      "office-16",
+      "office-06",
+      "office-07",
+      "office-03"
+     ]
+    },
+    {
+     "slug": "video-conferencing-works",
+     "name": "Video Conferencing Works",
+     "url": "services/office-interior/video-conferencing-works/",
+     "summary": "Meeting rooms set up for clear video calls.",
+     "includes": [
+      "Display and camera positioning",
+      "Microphones and speakers",
+      "Acoustic treatment",
+      "Cable management in tables",
+      "Room lighting for video"
+     ],
+     "options": [
+      "Huddle room",
+      "Boardroom",
+      "Training room"
+     ],
+     "images": [
+      "office-08",
+      "office-05",
+      "office-15",
+      "office-16",
+      "office-11",
+      "office-12"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "commercial-interior",
+   "name": "Commercial Interior",
+   "url": "services/commercial-interior/",
+   "summary": "Showrooms, clinics, caf\u00e9s and retail spaces built to perform.",
+   "services": [
+    {
+     "slug": "glazing-cladding",
+     "name": "Glazing and Cladding",
+     "url": "services/commercial-interior/glazing-cladding/",
+     "summary": "Glass facades, partitions and cladding for modern buildings.",
+     "includes": [
+      "Structural and semi-unitised glazing",
+      "ACP, HPL and stone cladding",
+      "Toughened and laminated glass",
+      "Facade lighting provisions",
+      "Sealing and weatherproofing"
+     ],
+     "options": [
+      "Curtain wall",
+      "Ventilated cladding",
+      "Accent cladding"
+     ],
+     "images": [
+      "ext-05",
+      "ext-08",
+      "office-17",
+      "ext-01",
+      "office-03",
+      "ext-03"
+     ]
+    },
+    {
+     "slug": "false-ceiling",
+     "name": "False Ceiling",
+     "url": "services/commercial-interior/false-ceiling/",
+     "summary": "Gypsum, grid and wooden ceilings with integrated lighting.",
+     "includes": [
+      "Gypsum and POP ceilings",
+      "Grid and acoustic ceiling tiles",
+      "Wooden and baffle ceilings",
+      "Cove and profile lighting",
+      "Service access panels"
+     ],
+     "options": [
+      "Gypsum",
+      "Acoustic grid",
+      "Baffle"
+     ],
+     "images": [
+      "living-03",
+      "office-09",
+      "living-05",
+      "bedroom-06",
+      "living-08",
+      "office-13"
+     ]
+    },
+    {
+     "slug": "flooring-designs",
+     "name": "Flooring Designs",
+     "url": "services/commercial-interior/flooring-designs/",
+     "summary": "Vitrified, wooden, vinyl, carpet and stone flooring.",
+     "includes": [
+      "Vitrified and large-format tiles",
+      "Engineered wood and laminate",
+      "Vinyl and carpet tiles",
+      "Natural stone",
+      "Levelling and skirting"
+     ],
+     "options": [
+      "High traffic",
+      "Warm finish",
+      "Acoustic"
+     ],
+     "images": [
+      "floor-01",
+      "living-26",
+      "office-07",
+      "living-11",
+      "office-08",
+      "bath-06"
+     ]
+    },
+    {
+     "slug": "cctv",
+     "name": "CCTV",
+     "url": "services/commercial-interior/cctv/",
+     "summary": "CCTV surveillance planned with your interiors.",
+     "includes": [
+      "Site survey and camera layout",
+      "IP and HD camera options",
+      "NVR and storage sizing",
+      "Concealed cabling",
+      "Remote viewing setup"
+     ],
+     "options": [
+      "Small premises",
+      "Multi-floor",
+      "Integrated"
+     ],
+     "images": [
+      "cctv-01",
+      "office-07",
+      "office-02",
+      "network-02",
+      "office-09",
+      "office-01"
+     ]
+    },
+    {
+     "slug": "access-control-system",
+     "name": "Access Control System",
+     "url": "services/commercial-interior/access-control-system/",
+     "summary": "Card, PIN, biometric and mobile access for your premises.",
+     "includes": [
+      "Card, PIN and biometric readers",
+      "Electromagnetic and electric strike locks",
+      "Attendance integration",
+      "Visitor management options",
+      "Emergency release"
+     ],
+     "options": [
+      "Single door",
+      "Networked",
+      "Integrated"
+     ],
+     "images": [
+      "access-01",
+      "office-18",
+      "office-02",
+      "office-01",
+      "office-17",
+      "network-01"
+     ]
+    },
+    {
+     "slug": "hvac-works",
+     "name": "HVAC Works",
+     "url": "services/commercial-interior/hvac-works/",
+     "summary": "Air-conditioning and ventilation coordinated with ceilings.",
+     "includes": [
+      "Heat load assessment",
+      "Cassette, ducted and VRF systems",
+      "Ducting and diffuser layouts",
+      "Fresh air and exhaust",
+      "Drain and service access"
+     ],
+     "options": [
+      "Split and cassette",
+      "Ducted",
+      "VRF"
+     ],
+     "images": [
+      "office-13",
+      "office-09",
+      "office-07",
+      "office-08",
+      "office-10",
+      "office-14"
+     ]
+    },
+    {
+     "slug": "door-system",
+     "name": "Door System",
+     "url": "services/commercial-interior/door-system/",
+     "summary": "Wooden, glass, fire-rated and automatic doors.",
+     "includes": [
+      "Flush and veneer doors",
+      "Frameless glass doors",
+      "Fire-rated doors",
+      "Automatic sliding doors",
+      "Door closers, locks and handles"
+     ],
+     "options": [
+      "Glass",
+      "Timber",
+      "Automatic"
+     ],
+     "images": [
+      "wardrobe-01",
+      "office-18",
+      "office-02",
+      "access-01",
+      "stairs-02",
+      "office-17"
+     ]
+    },
+    {
+     "slug": "cabin-and-partitions",
+     "name": "Cabins and Partitions",
+     "url": "services/commercial-interior/cabin-and-partitions/",
+     "summary": "Glass and drywall partitions for cabins and meeting rooms.",
+     "includes": [
+      "Glass partitions with frosting",
+      "Gypsum and drywall partitions",
+      "Acoustic insulation",
+      "Integrated doors and blinds",
+      "Cabling paths"
+     ],
+     "options": [
+      "All-glass",
+      "Solid",
+      "Hybrid"
+     ],
+     "images": [
+      "office-18",
+      "office-02",
+      "office-17",
+      "office-05",
+      "office-12",
+      "office-03"
+     ]
+    },
+    {
+     "slug": "wall-designs",
+     "name": "Wall Designs",
+     "url": "services/commercial-interior/wall-designs/",
+     "summary": "Feature walls in panelling, stone, slats and graphics.",
+     "includes": [
+      "Wooden and fluted panelling",
+      "Stone and textured finishes",
+      "Branding and graphic walls",
+      "Acoustic wall panels",
+      "Integrated lighting"
+     ],
+     "options": [
+      "Panelled",
+      "Stone",
+      "Graphic"
+     ],
+     "images": [
+      "tv-01",
+      "bath-09",
+      "living-21",
+      "living-11",
+      "office-04",
+      "bath-03"
+     ]
+    },
+    {
+     "slug": "fire-and-safety",
+     "name": "Fire and Safety",
+     "url": "services/commercial-interior/fire-and-safety/",
+     "summary": "Fire detection, alarms and suppression coordinated with interiors.",
+     "includes": [
+      "Smoke and heat detectors",
+      "Fire alarm panels",
+      "Sprinkler coordination",
+      "Extinguishers and hose reels",
+      "Exit signage and emergency lighting"
+     ],
+     "options": [
+      "Detection",
+      "Suppression",
+      "Life safety"
+     ],
+     "images": [
+      "office-09",
+      "office-07",
+      "office-13",
+      "office-10",
+      "office-01",
+      "office-14"
+     ]
+    },
+    {
+     "slug": "lights-works",
+     "name": "Lighting Works",
+     "url": "services/commercial-interior/lights-works/",
+     "summary": "Lighting design and installation for every space.",
+     "includes": [
+      "Lighting layout and lux planning",
+      "Cove, linear and track lights",
+      "Decorative pendants",
+      "Dimming and scene control",
+      "Energy-efficient LED fittings"
+     ],
+     "options": [
+      "Ambient",
+      "Task",
+      "Accent"
+     ],
+     "images": [
+      "lights-01",
+      "lights-02",
+      "dining-03",
+      "living-19",
+      "bedroom-16",
+      "dining-01"
+     ]
+    },
+    {
+     "slug": "network-control",
+     "name": "Network Control",
+     "url": "services/commercial-interior/network-control/",
+     "summary": "Structured cabling, racks and Wi-Fi for reliable networks.",
+     "includes": [
+      "Structured cabling",
+      "Rack and patch panel installation",
+      "Wi-Fi access point planning",
+      "Cable labelling and testing",
+      "Server room coordination"
+     ],
+     "options": [
+      "Small office",
+      "Multi-floor",
+      "Server room"
+     ],
+     "images": [
+      "network-01",
+      "network-02",
+      "office-16",
+      "office-06",
+      "office-07",
+      "office-03"
+     ]
+    },
+    {
+     "slug": "video-conferencing-works",
+     "name": "Video Conferencing Works",
+     "url": "services/commercial-interior/video-conferencing-works/",
+     "summary": "Meeting rooms set up for clear video calls.",
+     "includes": [
+      "Display and camera positioning",
+      "Microphones and speakers",
+      "Acoustic treatment",
+      "Cable management in tables",
+      "Room lighting for video"
+     ],
+     "options": [
+      "Huddle room",
+      "Boardroom",
+      "Training room"
+     ],
+     "images": [
+      "office-08",
+      "office-05",
+      "office-15",
+      "office-16",
+      "office-11",
+      "office-12"
+     ]
+    }
+   ]
+  }
+ ],
+ "portfolio": [
+  {
+   "slug": "modular-kitchen",
+   "name": "Modular Kitchen",
+   "url": "projects/modular-kitchen/",
+   "images": [
+    "kitchen-05",
+    "kitchen-01",
+    "kitchen-09",
+    "kitchen-08",
+    "kitchen-06",
+    "kitchen-02",
+    "kitchen-03",
+    "kitchen-07",
+    "kitchen-10"
+   ],
+   "note": ""
+  },
+  {
+   "slug": "pooja-shelves",
+   "name": "Pooja Shelves",
+   "url": "projects/pooja-shelves/",
+   "images": [
+    "tv-02",
+    "wall-01",
+    "wardrobe-02",
+    "living-18",
+    "living-15",
+    "kitchen-04"
+   ],
+   "note": "Closest available freely licensed imagery (display shelving and niches). Replace with your own pooja unit photographs."
+  },
+  {
+   "slug": "wardrobes",
+   "name": "Wardrobe",
+   "url": "projects/wardrobes/",
+   "images": [
+    "wardrobe-01",
+    "wardrobe-02",
+    "bedroom-17",
+    "kitchen-10",
+    "bedroom-07",
+    "bedroom-04"
+   ],
+   "note": ""
+  },
+  {
+   "slug": "living-rooms",
+   "name": "Living Room",
+   "url": "projects/living-rooms/",
+   "images": [
+    "living-12",
+    "living-03",
+    "living-14",
+    "living-19",
+    "living-21",
+    "living-24",
+    "living-11",
+    "living-07",
+    "living-05"
+   ],
+   "note": ""
+  },
+  {
+   "slug": "bedrooms",
+   "name": "Bedroom",
+   "url": "projects/bedrooms/",
+   "images": [
+    "bedroom-12",
+    "bedroom-09",
+    "bedroom-16",
+    "bedroom-14",
+    "bedroom-05",
+    "bedroom-10",
+    "bedroom-13",
+    "bedroom-15",
+    "bedroom-02"
+   ],
+   "note": ""
+  },
+  {
+   "slug": "workspaces",
+   "name": "Office and Commercial",
+   "url": "projects/workspaces/",
+   "images": [
+    "office-08",
+    "office-17",
+    "office-05",
+    "office-14",
+    "office-13",
+    "office-04",
+    "office-03",
+    "ext-05",
+    "ext-06"
+   ],
+   "note": ""
+  }
+ ]
+}

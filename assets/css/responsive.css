@@ -1,0 +1,55 @@
+/* responsive.css: fine-tuning for very small phones, tablets and large screens */
+.pitem figure,.m0{margin:0}
+.spacer{height:clamp(28px,5vw,48px)}
+.noscript-msg{padding:40px;text-align:center}
+/* very small phones (iPhone SE 1st gen, 320px) */
+@media (max-width:359px){
+  :root{--gutter:14px}
+  .brand-name{font-size:1.15rem;max-width:46vw}
+  .brand-mark{width:32px;height:32px}
+  .btn{padding:0 18px;font-size:.74rem;letter-spacing:.1em}
+  .hero h1{font-size:2.3rem}
+  .actionbar a{font-size:.7rem;gap:6px}
+  .marquee li{font-size:1.05rem;padding:18px 20px}
+  .faq summary{font-size:1.15rem}
+  .pgrid{gap:6px}
+  .pitem figcaption{font-size:.7rem;padding:24px 8px 8px}
+  .pitem figcaption b{font-size:.92rem}
+}
+/* phones */
+@media (max-width:599px){
+  .hero-ctas .btn{flex:1 1 auto}
+  .head{margin-bottom:28px}
+  .svc-tile{min-height:340px}
+  .tcard blockquote{font-size:1.18rem}
+}
+/* tablets (iPad Mini / Air / Pro portrait) */
+@media (min-width:600px) and (max-width:1099px){
+  .hero h1{max-width:14ch}
+  .svc-groups{grid-template-columns:repeat(2,1fr)}
+  .svc-groups>:last-child:nth-child(odd){grid-column:span 2}
+}
+/* desktop nav fits without the CTA between 1100 and 1359 */
+@media (min-width:1100px) and (max-width:1359px){
+  .hdr-cta{display:none}
+  .nav-top{padding:0 9px;font-size:.82rem}
+}
+/* large monitors */
+@media (min-width:1600px){
+  :root{--maxw:1480px}
+  body{font-size:17px}
+}
+@media (min-width:1900px){
+  :root{--maxw:1640px}
+}
+.sm-h{font-size:clamp(1.4rem,3vw,1.8rem);color:var(--accent);margin-top:32px}
+/* touch targets: at least 44px tall */
+.link-arrow{min-height:44px}
+.brand{min-height:44px}
+@media(min-width:1024px){.pgrid:not(.feature){grid-template-columns:repeat(3,1fr)}}
+/* over the hero photo the header and ghost button stay light, whatever the theme */
+.page-home .site-header:not(.solid){color:#fff}
+.page-home .site-header:not(.solid) .brand-name small{color:rgb(255 255 255 / .75)}
+.page-home .site-header:not(.solid) .burger{border-color:rgb(255 255 255 / .35)}
+.hero .btn-ghost{color:#fff;border-color:rgb(255 255 255 / .55)}
+.hero .btn-ghost:hover{color:var(--accent);border-color:var(--accent)}

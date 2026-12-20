@@ -1,0 +1,87 @@
+{
+ "key": "tharai-demo-p4v9",
+ "id": "tharai",
+ "active": true,
+ "business": {
+  "name": "Tharai Living",
+  "tagline": "Floors, walls and everything between",
+  "designer": "Designer name (sample)",
+  "phone": "+91 90000 00002",
+  "whatsapp": "919000000002",
+  "email": "hello@example.org",
+  "address": "Office address (sample), KK Nagar, Madurai 625020",
+  "city": "Madurai",
+  "state": "Tamil Nadu",
+  "areas": [
+   "KK Nagar",
+   "Anna Nagar",
+   "Thirunagar",
+   "Tallakulam"
+  ],
+  "map_query": "KK Nagar, Madurai",
+  "facebook": "https://www.facebook.com/",
+  "instagram": "https://www.instagram.com/",
+  "youtube": "https://www.youtube.com/",
+  "hours": "Mon – Sat, 10:00 am – 7:00 pm",
+  "price_1": "3.0 L",
+  "price_2": "5.0 L",
+  "price_3": "8.5 L"
+ },
+ "theme": {
+  "bg": "#0b1416",
+  "bg2": "#101d20",
+  "surface": "#15272a",
+  "ink": "#eaf2f0",
+  "ink2": "#a3b8b5",
+  "accent": "#d9a441",
+  "accentInk": "#10140f",
+  "line": "#22383b",
+  "fontHead": "Marcellus",
+  "fontBody": "Outfit"
+ },
+ "_sheet_theme": {
+  "bg": "#0b1416",
+  "bg2": "#101d20",
+  "surface": "#15272a",
+  "ink": "#eaf2f0",
+  "ink2": "#a3b8b5",
+  "accent": "#d9a441",
+  "accentInk": "#10140f",
+  "line": "#22383b",
+  "fontHead": "Marcellus",
+  "fontBody": "Outfit"
+ },
+ "pages": {
+  "visible": [
+   "home",
+   "about",
+   "services/office-interior/*",
+   "services/commercial-interior/*",
+   "projects",
+   "contact",
+   "privacy-policy",
+   "terms-and-conditions",
+   "sitemap"
+  ]
+ },
+ "limits": {
+  "images": 200,
+  "videos": 30,
+  "storageMB": 1024
+ },
+ "auth": {
+  "salt": "r/+t+MZkzHs1tpzgQnOFPA==",
+  "hash": "cgUi9dBSNGJqPrncNyuECDukWx+3NfeJtcUvTZrGruA=",
+  "iter": 100000
+ },
+ "content": {},
+ "media": {},
+ "sections": {},
+ "usage": {
+  "images": 0,
+  "videos": 0,
+  "bytes": 0
+ },
+ "updated": "2026-12-20T08:20:32Z",
+ "rev": 1
+}
